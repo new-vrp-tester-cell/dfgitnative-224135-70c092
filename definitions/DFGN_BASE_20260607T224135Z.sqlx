@@ -1,2 +1,0 @@
-config { type: "operations" }
-select "DFGN_BASE_20260607T224135Z" as git_native_sidecar_canary;
