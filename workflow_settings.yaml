@@ -1,0 +1,4 @@
+dataformCoreVersion: "3.0.59"
+defaultProject: "new-attacker-vrp-tester"
+defaultDataset: "df_git_native_sidecar_224135"
+defaultLocation: "US"
