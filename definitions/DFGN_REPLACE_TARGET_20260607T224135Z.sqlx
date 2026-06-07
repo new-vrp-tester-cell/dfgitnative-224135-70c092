@@ -1,0 +1,2 @@
+config { type: "operations" }
+select "DFGN_REPLACE_TARGET_20260607T224135Z" as git_native_sidecar_canary;
